@@ -1,4 +1,7 @@
+***
 # An intro guide.
+***
+### ff
 
 This guide will introduce you using a very top-down approach.
 
@@ -10,7 +13,22 @@ After,
 
 [Macro view of Project writed in Life]
 
-fffff
+#### Controlled-environments
+Keywords: _environment, signal, observer._
+
+Content of insights,bundles,HelloWorld.insights.bundle.life:
+
+```
+Pre-defined data:
+    .~HelloWorldMessage := 'Hello, world!'
+
+Speaker (as actor)
+    say_HelloWorld (as action)
+                    ] (*    []  v" .SomeDisplayDevice, [.show, .~HelloWorldMessage]
+                                v* SentMsgToDevice
+                            ?* SentMsgToDevice
+                      *)
+```
 
 [Holding values](ccc)
 
