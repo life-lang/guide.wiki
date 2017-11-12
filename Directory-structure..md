@@ -1,9 +1,9 @@
 <root of my project>
-* LICENSE
-* bin
-* conf
-* docs
-* src
+* * LICENSE
+* * bin
+* * conf
+* * docs
+* * src
 ** main
 ...life
 ....org
