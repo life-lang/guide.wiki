@@ -1,22 +1,34 @@
 # An intro guide.
 
-[ac](ccc)
+This guide will introduce you using a very top-down approach.
 
-system
-..subsystemA
-..module1
-...dmodel
-....actors
-....entities
-....processes
-....rules
-....specs
-.stechnical
-.. communication
-.. persistence
-... orm
-... storage
-..subsystemB
+We start by showing you why to use Life.
+
+After,
+. we show you how to organize/structure directories.
+. We show you how to structure directories.
+
+[Macro view of Project writed in Life]
+
+fffff
+
+[Holding values](ccc)
+
+..[Actors](ccc)
+..[Processes](ccc)
+...[Phases](ccc)
+
+[Holding values](ccc)
+
+[Statements](ccc)
+..[checking](ccc)
+..[looping](ccc)
+..[invoking](ccc)
+..[emiting signals](ccc)
+
+[File name prefixes](ccc)
+[File name extensions/suffixes](ccc)
+
 
 Edit the file: insights,MyFirstLifeProgram.bundle.life
 
