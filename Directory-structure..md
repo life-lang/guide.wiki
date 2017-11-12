@@ -1,3 +1,4 @@
+
 At root of the project:
 
 * Root_of_MyProject/
@@ -93,3 +94,55 @@ Deep into (3):
                             * ...
         * tests/
             * ...
+
+You can use the following shell script ;)
+
+```
+#!/bin/bash
+
+myrootproject = MyRootProject
+mycompany     = org.mycompany
+mysystem      = mysystem1
+
+# Creating generic project-directory-structure:
+mkdir $myrootproject/
+mkdir $myrootproject/LICENSE/
+mkdir $myrootproject/bin/
+mkdir $myrootproject/conf/
+mkdir $myrootproject/docs/
+mkdir $myrootproject/src/
+mkdir $myrootproject/src/main/
+mkdir $myrootproject/src/main/life/
+mkdir $myrootproject/src/tests/
+mkdir $myrootproject/src/tests/stress/
+mkdir $myrootproject/src/tests/ui/
+
+# Creating Life-approach project-directory-structure:
+mkdir $myrootproject/src/main/life/
+mkdir $myrootproject/src/main/$mycompany/
+mkdir $myrootproject/src/main/$mycompany/$mysystem/
+mkdir $myrootproject/src/main/$mycompany/$mysystem/dmodel/
+mkdir $myrootproject/src/main/$mycompany/$mysystem/dmodel/actors/
+mkdir $myrootproject/src/main/$mycompany/$mysystem/dmodel/entities/
+mkdir $myrootproject/src/main/$mycompany/$mysystem/dmodel/processes/
+mkdir $myrootproject/src/main/$mycompany/$mysystem/dmodel/rules/
+mkdir $myrootproject/src/main/$mycompany/$mysystem/dmodel/specs/
+mkdir $myrootproject/src/main/$mycompany/$mysystem/stechnical/
+mkdir $myrootproject/src/main/$mycompany/$mysystem/stechnical/communication/
+mkdir $myrootproject/src/main/$mycompany/$mysystem/stechnical/communication/endpoints/
+mkdir $myrootproject/src/main/$mycompany/$mysystem/stechnical/communication/endpoints/com/
+mkdir $myrootproject/src/main/$mycompany/$mysystem/stechnical/communication/endpoints/corba/
+mkdir $myrootproject/src/main/$mycompany/$mysystem/stechnical/communication/endpoints/dcom/
+mkdir $myrootproject/src/main/$mycompany/$mysystem/stechnical/communication/endpoints/ejbs/
+mkdir $myrootproject/src/main/$mycompany/$mysystem/stechnical/communication/endpoints/plainfiles/
+mkdir $myrootproject/src/main/$mycompany/$mysystem/stechnical/communication/endpoints/servlets/
+mkdir $myrootproject/src/main/$mycompany/$mysystem/stechnical/communication/endpoints/webservices/
+mkdir $myrootproject/src/main/$mycompany/$mysystem/stechnical/persistence/
+mkdir $myrootproject/src/main/$mycompany/$mysystem/stechnical/persistence/orm/
+mkdir $myrootproject/src/main/$mycompany/$mysystem/stechnical/persistence/orm/mapped_entities/
+mkdir $myrootproject/src/main/$mycompany/$mysystem/stechnical/persistence/formats_and_layouts/
+mkdir $myrootproject/src/main/$mycompany/$mysystem/stechnical/persistence/formats_and_layouts/csv/
+mkdir $myrootproject/src/main/$mycompany/$mysystem/stechnical/persistence/formats_and_layouts/txt/
+mkdir $myrootproject/src/main/$mycompany/$mysystem/stechnical/persistence/formats_and_layouts/xml/
+mkdir $myrootproject/src/main/$mycompany/$mysystem/stechnical/persistence/storage/
+```
