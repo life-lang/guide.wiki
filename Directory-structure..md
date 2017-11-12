@@ -6,6 +6,38 @@
     * src/
         * main/
             * life/
+    * tests/
+        * stress/
+        * ui/
+
+Deep into (1):
+
+* Root_of_MyProject/
+    * ...
+    * src/
+        * main/
+            * life/
+                * org.mycompany/
+                    * mysystem/
+                        * subsystemA/
+                            * module1/
+                                * dmodel/
+                                * stechnical/
+                            * module2/
+                                * dmodel/
+                                * stechnical/
+                        * subsystemB/
+                            * ...
+    * tests/
+        * ...
+
+Deep into (2):
+
+* Root_of_MyProject/
+    * ...
+    * src/
+        * main/
+            * life/
                 * org.mycompany/
                     * mysystem/
                         * subsystemA/
@@ -47,5 +79,4 @@
                         * subsystemB/
                             * ...
     * tests/
-        * stress/
-        * ui/
+        * ...
