@@ -23,11 +23,9 @@ Deep into (1):
                     * mysystem/
                         * subsystemA/
                             * module1/
-                                * dmodel/
-                                * stechnical/
+                                * ...
                             * module2/
-                                * dmodel/
-                                * stechnical/
+                                * ...
                         * subsystemB/
                             * ...
         * tests/
@@ -44,15 +42,17 @@ Deep into (2):
                     * mysystem/
                         * subsystemA/
                             * module1/
-                                * ...
+                                * dmodel/
+                                * stechnical/
                             * module2/
-                                * ...
+                                * dmodel/
+                                * stechnical/
                         * subsystemB/
                             * ...
         * tests/
             * ...
 
-Deep into (2):
+Deep into (3):
 
 * Root_of_MyProject/
     * ...
