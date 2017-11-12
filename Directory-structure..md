@@ -18,10 +18,35 @@
                                     * specs
                                 * stechnical
                                     * communication
+                                        * endpoints
+                                            * com
+                                            * corba
+                                            * dcom
+                                            * ejbs
+                                            * plainfiles
+                                            * servlets
+                                            * webservices
                                     * persistence
                                         * orm
+                                            * mapped_entities
+                                        * formats_and_layouts
+                                            * csv
+                                            * txt
+                                            * xml
                                         * storage
-                        * ..subsystemB
+                            * module2
+                                * dmodel
+                                    * actors
+                                    * entities
+                                    * processes
+                                    * rules
+                                    * specs
+                                * stechnical
+                                    * communication
+                                    * persistence
+                        * subsystemB
+                            * ...
+
     * tests
         * stress
         * ui
