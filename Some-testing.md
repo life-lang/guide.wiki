@@ -1,6 +1,29 @@
 # An intro guide.
 
+## Action naming style:
 
+The Life style is:
+
+<a verb>_<a preposition>_<A Name>_<another preposition>_<Another Name> (as ...)
+        indent of 16
+        ] ...
+
+Strange in the begining. We know.
+
+So, valid action names:
+
+* say_HelloWorld
+* send_Message_to_User
+* wait_for_Message_before_acting
+
+Value-holders (variables, constants) names start with an uppercase letter. Uppercase letters join words.
+So, valid action names:
+* CustomerName
+* TargetCityName
+* NameOfTargetCity is a valid name, but disencoraged because 'of' preposition.
+
+Comparison
+We saw, during years, f
 
 | Statement | Character |
 |-----------|:--------:|
