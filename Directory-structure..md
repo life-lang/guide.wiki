@@ -1,3 +1,5 @@
+At root of the project:
+
 * Root_of_MyProject/
     * LICENSE/
     * bin/
@@ -28,8 +30,27 @@ Deep into (1):
                                 * stechnical/
                         * subsystemB/
                             * ...
-    * tests/
-        * ...
+        * tests/
+            * ...
+
+Deep into (2):
+
+* Root_of_MyProject/
+    * ...
+    * src/
+        * main/
+            * life/
+                * org.mycompany/
+                    * mysystem/
+                        * subsystemA/
+                            * module1/
+                                * ...
+                            * module2/
+                                * ...
+                        * subsystemB/
+                            * ...
+        * tests/
+            * ...
 
 Deep into (2):
 
@@ -67,15 +88,7 @@ Deep into (2):
                                             * xml/
                                         * storage/
                             * module2/
-                                * dmodel/
-                                    * actors/
-                                    * entities/
-                                    * processes/
-                                    * rules/
-                                    * specs/
-                                * stechnical/
-                                    * communication/
-                                    * persistence/
+                                * ...
                         * subsystemB/
                             * ...
         * tests/
