@@ -6,9 +6,9 @@
     * src/
         * main/
             * life/
-    * tests/
-        * stress/
-        * ui/
+        * tests/
+            * stress/
+            * ui/
 
 Deep into (1):
 
@@ -78,5 +78,5 @@ Deep into (2):
                                     * persistence/
                         * subsystemB/
                             * ...
-    * tests/
-        * ...
+        * tests/
+            * ...
