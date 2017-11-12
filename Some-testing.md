@@ -1,5 +1,23 @@
 # An intro guide.
 
+system
+..subsystemA
+..module1
+...dmodel
+....actors
+....entities
+....processes
+....rules
+....specs
+.stechnical
+.. communication
+.. persistence
+... orm
+... storage
+..subsystemB
+
+Edit the file: insights,MyFirstLifeProgram.bundle.life
+
 ## Action naming style:
 
 The Life style is:
