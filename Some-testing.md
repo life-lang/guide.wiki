@@ -1,7 +1,86 @@
-aaa
-bb
-cc
-dd
+# An intro guide.
+
+
+
+| Statement | Character |
+|-----------|:--------:|
+| if          | ?|
+| loop        | o|
+| emit signal | *|
+
+| Statement | Character |
+|-----------|:--------:|
+| may fork  | +|
+| join      | v|
+
+
+| Action name | action body        | | |
+|-------------|:------------------:|-|-|
+| ```say_HelloWorld (as action)``` |         | |
+|                                  | ```]``` | |
+|                                  |         | ```...statements...``` |
+
+
+
+## Intro.
+
+Life computer programming language was shaped to make easy write parallel/concurrent programs.
+With parallel/concurrency and object-oriented-thinking in mind, we've got the point that one simple
+character could signalize a parallel operation. As well as another simple character could signalize
+a serial operation. And that so on.
+
+So, that's it.
+
+One simple character for:
+* Checking values (if);
+* Looping (while);
+* Emiting signals;
+* Sending messages;
+
+About object-oriented-thinking, we have:
+* Actors;
+* Invariants;
+* Domain-modeling
+* Processes;
+* Entities;
+* Rules;
+
+### 'Hello, world!!' example!
+
+<myprojecthome>/src/main/life/HelloWorld/insights/bundle/HelloWorld.bundle.life
+
+```
+PreDefs<br>
+                .~MsgHelloWorld := 'Hello, World!!'
+
+say_HelloWorld (as method)
+                ] v" {System}.out} [println, .~MsgHelloWorld]
+
+MainEntryPoint (as method)
+                ] v! . [say_HelloWorld!]
+```
+
+ValueHolders datatypes:
+
+. Integer (e.g., $MyAge)
+. Decimal (e.g., $MyAge)
+. Text    (e.g., .~MyName)
+. Object reference (e.g., .Customer)
 
 ***
-d
+The simple form to test a variable content is using the '?' command. It is the 'if' in many others languages.
+
+You can parallel tests! So,
+
++? $a == $b
+        # $a equals $b
++? $a > $b
+        # $a greater than $b
++? $a < $b
+        # $a lesser than $b
+vz
+        # Hmmm... ...will not be executed!! Never!!
+
+***
+Notes about design choices:
+- jkj
