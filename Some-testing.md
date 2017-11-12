@@ -30,6 +30,36 @@ Speaker (as actor)
                       *)
 ```
 
+
+```
+Pre-defined data:
+    .~TargetFilePath := '/home/me/myfiles/file1.txt'
+    .~OpenFileModes  := 'r'
+
+FileReader (as actor)
+    read_File (as action)
+                    i { .~TargetFilePath }
+                    o {}
+                    ] 
+                      v (*  []  v" .raf(RandomAccessFile) := [ .~TargetFilePath, .~OpenFileModes ]
+                            ?* FileNotFoundException
+                            ?* IOException
+                         *)
+                      v (*  []  o 
+                                    v" .~line := .raf [.read!]
+                                    v? .~line is_Null
+                                        v break
+                                    v" .~line := .~line [.trim!]
+                                    v" .~lines [.append .~line]
+                            ?* IOException
+                        *)
+                      v (*  []  ? .raf is_not_Null
+                                    v" .raf [.close!]
+                            ?* IOException
+                         *)
+```
+
+
 [Holding values](ccc)
 
 ..[Actors](ccc)
