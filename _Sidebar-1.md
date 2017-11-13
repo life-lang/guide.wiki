@@ -5,3 +5,5 @@
       * _domain-model, environment, context, controlled-environment, boundary, component, behaviour, structure, technical-support._
     * **[Object-oriented thinking](f)**
       * _actors, entities, processes, rules, invariants, workflow, dataflow, messages, signals._
+* **[Source code organization]()**
+  * Common directory structure
