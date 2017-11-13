@@ -1,9 +1,16 @@
 
 + **Disclamer**:
 + **An intro guide.**
-  + **Basics***
-    + ValueHolders (constants and variables)
+  + **Basics**
+    + _insights,Insights.insights.bundle.life_ file
+    + Actors, entities, processes
+    + Value-holders (constants and variables)
+    + Parallelization (and concurrency)
+    + Signals (and observers)
     + Control flow
+      + conditional
+      + looping
+      + deep returning
   + **All features in short.**
 * **Here we go**:
   * **[Systems]()**
