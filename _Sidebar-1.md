@@ -1,9 +1,13 @@
-a
+* Here we go:
 
-* b
-* d
+** Systems
 
-** e
-** f
+*** system, subsystems, modules, submodules
 
-* d
+** Systems analysis
+
+**** domain-model, environment, context, controlled-environment, boundary, component, behaviour, structure, technical-support.
+
+*** Object-oriented thinking
+
+**** actors, entities, processes, rules, invariants, workflow, dataflow, messages, signals
