@@ -33,8 +33,8 @@ Speaker (as actor)
 
 ```
 Pre-defined data:
-    .~TargetFilePath := '/home/me/myfiles/file1.txt'
-    .~OpenFileModes  := 'r'
+    .~TargetFilePath         := '/home/me/myfiles/file1.txt'
+ro  .~OpenFileForReadingMode := 'r'
 
 FileReader (as actor)
     read_File (as action)
