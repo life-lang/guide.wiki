@@ -5,5 +5,5 @@
       * _domain-model, environment, context, controlled-environment, boundary, component, behaviour, structure, technical-support._
     * **[Object-oriented thinking](f)**
       * _actors, entities, processes, rules, invariants, workflow, dataflow, messages, signals._
-* **[Source code organization]()**
+* **[Source code organization](https://github.com/life-lang/guide/wiki/Directory-structure.)**
   * Common directory structure
