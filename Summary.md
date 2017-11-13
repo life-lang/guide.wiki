@@ -13,3 +13,15 @@
       * _actors, entities, processes, rules, invariants, workflow, dataflow, messages, signals._
 * **[Source code organization](https://github.com/life-lang/guide/wiki/Directory-structure.)**
   * Common directory structure
+
+
+
+Value holder prefixes (variables and constants)
+Use the following prefixes at variable and constant names to help you:
+
+ValueHolders datatypes:
+|Prefix|Represent datatype|Example|
+|$ |Integer or Decimal|$MyAge   |
+|.~|String reference  |.~MyName |
+|. |Object reference  |.Customer|
+|[]|Array             |[]Data|
