@@ -1,4 +1,4 @@
-+ **Summary**:
++ **[Summary]()**:
 + **Disclamer**:
 + **An intro guide.**
   - **All features in short.**
@@ -6,5 +6,6 @@
   * **[Systems]()**
   * **[Systems analysis](f)**
     * **[Object-oriented thinking](f)**
+  * **[Systems programming](f)**
 * **[Source code organization](https://github.com/life-lang/guide/wiki/Directory-structure.)**
   * Common directory structure
