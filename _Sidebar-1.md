@@ -1,6 +1,6 @@
 + **Disclamer**:
 + **An intro guide.**
-  * **All features in short.**
+  - **All features in short.**
 
 * **Here we go**:
   * **[Systems]()**
