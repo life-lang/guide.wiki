@@ -28,3 +28,19 @@ Use the following prefixes at variable and constant names to help you:
 |.~|String reference  |.~MyName |
 |. |Object reference  |.Customer|
 |[]|Array             |[]Data   |
+
+
+
+
+Pre-defined data:
+
+ro $PI      := 3.14
+ro .~MyName := ''
+
+
+math processing
+text processing
+io processing
+
+64bytes 8qwords
+registers: $base,$si,$di,$acumu,$counter,.data,$bp,$sp
