@@ -1,5 +1,5 @@
++ **[WikiHome](https://github.com/life-lang/guide/wiki/Home)**:
 + **[Summary](https://github.com/life-lang/guide/wiki/Summary)**:
-+ **Disclamer**:
 + **An intro guide.**
   - **All features in short.**
 * **Here we go**:
