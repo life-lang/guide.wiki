@@ -1,4 +1,4 @@
-+ **[Summary]()**:
++ **[Summary](https://github.com/life-lang/guide/wiki/Summary)**:
 + **Disclamer**:
 + **An intro guide.**
   - **All features in short.**
